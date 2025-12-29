@@ -1,0 +1,613 @@
+:root {
+  --backgroundWhite: #f9f9f9;
+  --backgroundDarkBlue: #1f2041;
+  --whitePure: #ffffff;
+  --grey: #adb6c4;
+  --gold: #d4af37;
+  --red: #af0808;
+}
+
+* {
+  font-family: Roboto, sans-serif;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--backgroundWhite);
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 16px;
+}
+
+.site-section {
+  /* to ustawia padding po bokach, gora doł w poszczególnej sekcji  */
+  padding: 0 120px;
+  margin: 0 auto;
+}
+
+#header-wrapper {
+  background-color: var(--backgroundDarkBlue);
+  position: relative;
+  height: 500px;
+  width: 100%;
+  padding: 37px 0;
+}
+
+.nav-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  justify-items: center;
+  flex-wrap: wrap;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+.nav-list {
+  display: flex;
+  column-gap: 30px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--whitePure);
+}
+.nav-btn {
+  all: unset;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-btn:hover {
+  color: var(--grey);
+}
+
+.active-nav-btn {
+  color: var(--grey);
+}
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+.bar {
+  width: 37.5px;
+  height: 3px;
+  border-radius: 1.5px;
+  background-color: var(--whitePure);
+}
+
+.logo {
+  display: flex;
+  flex-direction: row;
+  font-size: 36px;
+  font-weight: 700;
+}
+.logo-left {
+  color: var(--gold);
+}
+
+.logo-right {
+  color: var(--grey);
+}
+
+.logo-credits {
+  color: var(--whitePure);
+}
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+h1 {
+  min-height: 108px;
+  font-family: League Gothic;
+  font-weight: 400;
+  font-size: 96px;
+  line-height: 100%;
+  text-align: center;
+  color: var(--whitePure);
+  margin-bottom: 4px;
+}
+h2 {
+  min-height: 30px;
+  font-family: League Spartan;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 11.52px;
+  text-align: center;
+  color: var(--whitePure);
+}
+h3 {
+  color: var(--backgroundDarkBlue);
+  font-family: League Spartan;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  padding: 0 0 17px;
+}
+
+h4 {
+  color: var(--whitePure);
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+}
+#main-wrapper {
+  background-color: var(--backgroundWhite);
+  width: 100%;
+}
+.main-container {
+  width: 100%;
+}
+.container-home {
+  padding: 84px 121px;
+}
+
+.container-about {
+  padding: 84px 121px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.my-image {
+  width: 100%;
+  height: 311px;
+  border-radius: 16px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.container-about-me {
+  padding: 65px 0 0;
+}
+
+.div-my-skills {
+  padding: 40px 0 0;
+}
+.skills-wrapper {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  column-gap: 75.6px;
+  row-gap: 32px;
+}
+.skill-wrapper {
+  height: 69px;
+  width: 182px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.skill-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.skill-experience {
+  display: flex;
+  gap: 12px;
+}
+.logo-wrapper {
+  height: 64px;
+  width: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.skill-logo {
+  height: 100%;
+}
+.dot-empty {
+  height: 12px;
+  width: 12px;
+  border: solid 1px var(--backgroundDarkBlue);
+  border-radius: 50%;
+}
+.dot-full {
+  height: 12px;
+  width: 12px;
+  border: solid 1px var(--backgroundDarkBlue);
+  border-radius: 50%;
+  background-color: var(--backgroundDarkBlue);
+}
+.carousel-wrapper {
+  padding: 0 19px;
+  justify-items: center;
+}
+.carousel {
+  display: flex;
+  flex-direction: row;
+  column-gap: 41px;
+  row-gap: 41px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.carousel-buttons {
+  display: flex;
+  flex-direction: row;
+  column-gap: 55px;
+  padding: 84px 0;
+}
+
+.carousel button {
+  display: none;
+}
+
+.projects-container {
+  padding: 84px 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 84px;
+  align-items: center;
+}
+
+.projects-wrapper {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+  column-gap: 41px;
+  row-gap: 84px;
+}
+.project-wrapper {
+  position: relative;
+  height: 460px;
+  width: 360px;
+  padding: 18px 30px;
+  background-image: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, #000000 100%),
+    url(./assets/project-background.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  box-shadow: 0px 4px 4px 0px #00000040;
+}
+.project-ul {
+  list-style: disc;
+  padding-left: 17px;
+}
+.technology-li {
+  color: var(--whitePure);
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 100%;
+  padding-top: 40px;
+}
+
+.remove-btn {
+  height: 40px;
+  width: 40px;
+  background-color: var(--backgroundWhite);
+  background-image: url(./assets/trash-icon.png);
+  background-position: center;
+  border-radius: 8px;
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+}
+.action-button {
+  all: unset;
+  box-sizing: border-box;
+  height: 60px;
+  background-color: var(--grey);
+  border-radius: 8px;
+  box-shadow: 0px 4px 4px 0px #00000040;
+}
+
+.action-button-square {
+  width: 60px;
+}
+
+.action-button-wide {
+  width: 240px;
+  padding: 21px 49px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.send-message-button {
+  justify-content: center;
+}
+
+.previous-button {
+  background-image: url(./assets/arrow-icon-right-carrousel.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  rotate: 180deg;
+}
+
+.next-button {
+  background-image: url(./assets/arrow-icon-right-carrousel.png);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.submit-button {
+  align-self: center;
+}
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--backgroundWhite);
+  width: 800px;
+  height: 424px;
+  padding: 60px 120px;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  backdrop-filter: blur(12px);
+}
+
+.project-form {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+}
+
+.modal button {
+  transform: translateY(-2px);
+}
+input {
+  font-size: 16px;
+  background-color: var(--backgroundWhite);
+  outline: none;
+}
+
+.input-label {
+  padding: 0 0 27px;
+}
+
+.close-button {
+  width: 24px;
+  height: 24px;
+  background-image: url(./assets/close-icon.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  border: none;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+.input-container {
+  width: 100%;
+  height: 62px;
+  display: flex;
+  flex-direction: column;
+}
+.input-label {
+  font-weight: 700;
+}
+input {
+  border: none;
+  border-bottom: 2px solid var(--backgroundDarkBlue);
+}
+.error-input {
+  color: var(--red);
+}
+
+.paragraph-my-background {
+  padding: 65px 0;
+}
+.paragraph-my-hobbies {
+  padding: 0 0 84px;
+}
+.message-wrapper {
+  font-weight: 700;
+}
+
+.messages-wrapper {
+  padding: 65px 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 65px;
+}
+
+.contact-container {
+  padding: 65px 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 48px;
+  align-items: center;
+}
+
+.contact-form {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  gap: 65px;
+  box-sizing: border-box;
+}
+
+.contact-form-part-1 {
+  display: flex;
+  column-gap: 110px;
+  width: 100%;
+}
+
+.contact-form-part-2 {
+  width: 100%;
+}
+
+#footer-wrapper {
+  background-color: var(--backgroundDarkBlue);
+  height: 400px;
+  width: 100%;
+  padding: 60px 0;
+}
+
+footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.nav-footer ul {
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+}
+.footer-data {
+  color: var(--whitePure);
+  font-weight: 700;
+  padding: 143px 0 0;
+}
+
+.phoneNumber {
+  padding: 30 0;
+}
+.site-section {
+  max-width: 1920px;
+}
+
+.test {
+  text-align: left;
+}
+.h2-projects {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .site-section {
+    padding: 0 10px;
+  }
+  #header-wrapper {
+    padding: 10px 0;
+  }
+  .logo-top {
+    display: none;
+  }
+  .nav-wrapper {
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .nav {
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100vw;
+    padding: 28px 0;
+    border: 1px, solid, var(--backgroundWhite);
+    transform: translate(-100%);
+    background-color: var(--backgroundDarkBlue);
+  }
+  .nav-list {
+    flex-direction: column;
+    align-self: flex-start;
+    row-gap: 30px;
+  }
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+  }
+
+  .bar-open {
+    background-color: var(--gold);
+  }
+  .nav-open {
+    transform: translate(0);
+    z-index: 2;
+  }
+
+  .container-home {
+    padding: 84px 0;
+  }
+
+  .skills-wrapper {
+    justify-content: center;
+  }
+
+  .carousel {
+    flex-direction: column;
+  }
+  .projects-wrapper {
+    justify-content: center;
+  }
+  .project-wrapper {
+    width: 300px;
+  }
+  .container-about {
+    padding: 84px 6px;
+  }
+  .modal {
+    width: 300px;
+    height: 344px;
+    padding: 40px 10px;
+  }
+  .project-form {
+    gap: 40px;
+  }
+  .modal button {
+    transform: translateY(0px);
+  }
+  .contact-container {
+    padding: 84px 0;
+  }
+
+  .contact-form {
+    gap: 40px;
+  }
+  .contact-form-part-1 {
+    flex-direction: column;
+    row-gap: 40px;
+  }
+  .send-message-button {
+    margin: 44px 0 0;
+    width: 300px;
+  }
+
+  .messages-wrapper {
+    padding: 84px 0;
+    row-gap: 84px;
+  }
+
+  .nav-footer {
+    display: none;
+  }
+  footer {
+    justify-content: center;
+  }
+
+  .logo-footer {
+    font-size: 27px;
+  }
+
+  #footer-wrapper {
+    height: 232px;
+  }
+  .footer-data {
+    padding: 0 0 0;
+  }
+  .h2-projects {
+    display: block;
+  }
+
+  .previous-button {
+    rotate: 270deg;
+  }
+
+  .next-button {
+    rotate: 90deg;
+  }
+}
