@@ -36,7 +36,7 @@ const contentMySkills = {
     { name: "JavaScript", years: 3 },
     { name: "Git", years: 4 },
     { name: "Figma", years: 5 },
-    { name: "Chrome", years: 6 },
+    { name: "Chrome", years: 1 },
     { name: "VSCode", years: 10 },
     { name: "GitHub", years: 1 },
   ],
@@ -725,6 +725,7 @@ function loadContentContact() {
   buttonSend.type = "submit";
   buttonSend.textContent = "Send message";
   buttonSend.classList.add(
+    "nav-btn",
     "submit-button",
     "action-button-wide",
     "send-message-button"
