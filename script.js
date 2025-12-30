@@ -38,7 +38,7 @@ const contentMySkills = {
     { name: "Figma", years: 5 },
     { name: "Chrome", years: 1 },
     { name: "VSCode", years: 3 },
-    { name: "GitHub", years: 1 },
+    { name: "GitHub", years: 2 },
   ],
 };
 
